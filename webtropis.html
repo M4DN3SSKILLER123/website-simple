@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hutan Tropis & Bunga</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+
+  <style>
+    body {
+      padding: 2rem 0;
+      background: #f3f8f3;
+    }
+    main.container {
+      margin-top: 2rem;
+      margin-bottom: 3rem;
+    }
+    figure img {
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+    nav {
+      margin-bottom: 2rem;
+    }
+    section[aria-label="Subscribe example"] {
+      margin-top: 4rem;
+      padding: 2rem 0;
+      background: #e8f5e8;
+    }
+    footer.container {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #bcd5bd;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="container-fluid">
+    <ul>
+      <li><strong>Hutan Tropis</strong></li>
+    </ul>
+    <ul>
+      <li><a href="#">Beranda</a></li>
+      <li><a href="#">Galeri</a></li>
+      <li><a href="#" role="button">Jelajah</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="grid">
+      <section>
+        <hgroup>
+          <h2>Pesona Hutan Tropis</h2>
+          <h3>Dunia hijau penuh warna dan kehidupan</h3>
+        </hgroup>
+
+        <p>
+          Selamat datang di hutan tropis yang begitu hidup, dipenuhi pepohonan lebat, bunga-bunga langka, 
+          dan suara alam yang menenangkan. Halaman ini menampilkan keindahan, keragaman, dan ketenangan 
+          yang hanya dapat ditemukan di ekosistem paling berwarna di dunia.
+        </p>
+
+        <figure>
+          <img 
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop" 
+            alt="Hutan tropis dengan sinar matahari menembus pepohonan" 
+          />
+          <figcaption>
+            <a href="https://unsplash.com/photos/palm-forest-photo-1501785888041-af3ef285b470" target="_blank">
+              Hutan Tropis oleh Unsplash
+            </a>
+          </figcaption>
+        </figure>
+
+        <h3>Bunga-Bunga Eksotis Hutan Tropis</h3>
+        <p>
+          Dari anggrek yang mencolok hingga heliconia yang lembut, hutan tropis merupakan rumah bagi 
+          berbagai spesies bunga paling menakjubkan di dunia. Bentuk dan warnanya yang unik menarik 
+          para penyerbuk dan menciptakan pemandangan yang menakjubkan.
+        </p>
+
+        <figure>
+          <img 
+            src="https://images.unsplash.com/photo-1524592781678-b04e0e6a88c5?q=80&w=1600&auto=format&fit=crop" 
+            alt="Bunga-bunga tropis yang mekar di dalam hutan" 
+          />
+          <figcaption>
+            <a href="https://unsplash.com/photos/tropical-flower-photo-1524592781678-b04e0e6a88c5" target="_blank">
+              Bunga Tropis oleh Unsplash
+            </a>
+          </figcaption>
+        </figure>
+
+        <h3>Kehidupan Tersembunyi di Antara Pepohonan</h3>
+        <p>
+          Hutan tropis dipenuhi kehidupan—burung, serangga, mamalia kecil, dan ragam tumbuhan berwarna 
+          hidup berdampingan dalam harmoni. Ekosistem ini tumbuh subur dengan keanekaragaman yang luar biasa.
+        </p>
+
+        <figure>
+          <img 
+            src="https://images.unsplash.com/photo-1552083375-1447ce886485?q=80&w=1600&auto=format&fit=crop" 
+            alt="Satwa dan bunga tropis di lingkungan hutan" 
+          />
+          <figcaption>
+            <a href="https://unsplash.com/photos/tropical-wildlife-photo-1552083375-1447ce886485" target="_blank">
+              Satwa Tropis oleh Unsplash
+            </a>
+          </figcaption>
+        </figure>
+
+      </section>
+    </div>
+  </main>
+
+  <section aria-label="Subscribe example">
+    <div class="container">
+      <article>
+        <hgroup>
+          <h2>Terhubung Dengan Alam</h2>
+          <h3>Daftar untuk mendapatkan inspirasi alam setiap minggu</h3>
+        </hgroup>
+
+        <form class="grid">
+          <input type="text" id="firstname" name="firstname" placeholder="Nama Anda" aria-label="Nama" required />
+          <input type="email" id="email" name="email" placeholder="Alamat email" aria-label="Email" required />
+          <button type="submit" onclick="event.preventDefault()">Daftar</button>
+        </form>
+      </article>
+    </div>
+  </section>
+
+  <footer class="container">
+    <small>
+      <a href="#">Tentang</a> • 
+      <a href="#">Kontak</a>
+    </small>
+  </footer>
+
+</body>
+</html>
